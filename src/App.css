@@ -1,0 +1,72 @@
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  background-image: url(./assets/semaforo.avif);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  color: #e5e7eb;
+  font-family: sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.app {
+  text-align: center;
+  display: grid;
+  gap: 1rem;
+}
+
+.light {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  margin: 0 auto;
+  border: 6px solid rgba(63, 199, 25, 0.2);
+  box-shadow: 0 0 40px rgba(0, 0, 0, 0.6);
+  transition: background-color 0.2s ease;
+}
+
+.controls, .extras {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.controls button, .extras button {
+  padding: 0.6rem 1rem;
+  border-radius: 8px;
+  border: 2px solid black;
+  cursor: pointer;
+  font-weight: bold;
+  background-color: white;
+  color: black;
+  transition: background-color 0.3s, color 0.3s, box-shadow 0.3s;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.controls button.active {
+  color: white;
+  box-shadow: 0 0 10px rgba(0,0,0,0.5);
+}
+
+.controls button.active:nth-child(1) {
+  background-color: #22c55e;
+}
+
+
+.controls button.active:nth-child(2) {
+  background-color: #facc15;
+  color: black; 
+}
+
+.controls button.active:nth-child(3) {
+  background-color: #ef4444;
+}
